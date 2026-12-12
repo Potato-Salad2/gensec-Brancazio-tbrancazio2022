@@ -1,0 +1,13 @@
+# Sample IP addresses for testing the Threat Investigation Agent.
+# Lines starting with # are comments. Threat data changes daily, so the
+# notes below describe what OTX returned when this file was written
+# (December 2026), not guaranteed future results.
+
+185.220.101.1        # Tor exit node; referenced in many OTX pulses (honeypot feeds)
+45.155.205.233       # Referenced in ~28 OTX pulses (scanning / brute-force feeds)
+8.8.8.8              # Google Public DNS; OTX flags it as allowlisted, no pulses
+9.9.9.9              # Quad9 DNS; many OTX pulses BUT allowlisted -> tests the downgrade rule
+2001:4860:4860::8888 # Google Public DNS over IPv6
+141.98.11[.]11       # Defanged notation; tests refanging
+192.168.1.50         # Private address -> NOT APPLICABLE (no external lookup)
+999.10.10.10         # Invalid address -> rejected before any lookup
